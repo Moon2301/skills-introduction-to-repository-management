@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @Moon2301
+/src/backend/database.py      @Moon2301
+/src/backend/routers/auth.py  @Moon2301
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @Moon2301
